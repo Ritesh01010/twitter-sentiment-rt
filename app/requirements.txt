@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+vaderSentiment
+plotly
+wordcloud
+matplotlib
+python-dotenv
